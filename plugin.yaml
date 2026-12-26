@@ -1,0 +1,16 @@
+name: mekong-naga
+label: Mekong Naga
+version: "1.0.0"
+manifest_version: 2
+description: >
+  Laos temple sunset and Mekong dawn themes featuring Phaya Naga rising from
+  the Mekong River and breathing fireballs above the river. Painted temple
+  backdrops (light and dark) and a live chat-overlay river lane. 100% offline.
+author: pswong661-eng
+license: MIT
+kind: standalone
+requires_hermes: ">=1.0.4"
+provides_tools: []
+provides_hooks: []
+provides_middleware: []
+requires_env: []
